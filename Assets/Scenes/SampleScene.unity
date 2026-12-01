@@ -756,7 +756,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6232087093491359908, guid: b9ed8f9195da447c689fef2e6306b3bc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.57
       objectReference: {fileID: 0}
     - target: {fileID: 6232087093491359908, guid: b9ed8f9195da447c689fef2e6306b3bc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3189,7 +3189,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: cad8dfabe8aa244b4b8bb23a9a4660b1, type: 3}
     - {fileID: 21300000, guid: 61cf1f311f1ae4f58ab85cbad93e1e3f, type: 3}
     - {fileID: 21300000, guid: 29ecb1da7882647698c0f7dd189099b8, type: 3}
-  spawnPadding: 1
+  spawnPadding: 9.73
   minDistanceBetweenWords: 1.5
   maxSpawnAttempts: 30
   spawnFirstWordOnStart: 1
